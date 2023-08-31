@@ -1,3 +1,5 @@
+English  | [中文](https://github.com/AirboZH/halo-theme-chirpy/wiki/%E9%A6%96%E9%A1%B5)
+
 Welcome to the halo-chirpy!
 
 As you can see, this is a content-focused blog theme where we are committed to both article content and style, with the goal of improving theme responsiveness as much as possible.
