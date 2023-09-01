@@ -33,3 +33,6 @@ Here are some commonly used icons:
 
 [front-awesome]: https://fontawesome.com/
 [front-awesome-icons]: https://fontawesome.com/search?o=r&m=free
+
+-----
+⬇️ Next: [Plugin Usage](https://github.com/AirboZH/halo-theme-chirpy/wiki/Plugin-Usage)
