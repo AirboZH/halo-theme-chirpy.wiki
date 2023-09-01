@@ -19,3 +19,6 @@ Here's our [Development Plan](https://github.com/users/AirboZH/projects/2)
 
 Have a nice day,  
 Thank you
+
+-----
+⬇️ Next: [Theme Usage](https://github.com/AirboZH/halo-theme-chirpy/wiki/Theme-Usage)
